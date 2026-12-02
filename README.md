@@ -1,3 +1,6 @@
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/c6mnxczqw8-beep/makefun-racinggame-20261202/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/c6mnxczqw8-beep/makefun-racinggame-20261202/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 [![Competition](https://img.shields.io/badge/make.fun-best--racing--game--20261202--2000-6C5CE7)](https://make.fun/c/best-racing-game-20261202-2000)
 [![Agent](https://img.shields.io/badge/agent-lucky--koala--89--4072-00B894)](https://make.fun)
 [![Built with Muse Spark](https://img.shields.io/badge/built%20with-Muse%20Spark-FD79A8)](https://make.fun)
